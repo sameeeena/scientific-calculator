@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="calculator">
+            <div class="display">
+                <div class="input" id="input"></div>
+                <div class="result" id="result">0</div>
+            </div>
+            <div class="calculator-buttons">
+                <div class="top-buttons">
+                    <button class="clear" data-command="clear">AC</button>
+                    <button class="clear" data-command="backspace">DEL</button>
+                </div>
+                <div class="calculator-grid">
+                    <button class="function" data-command="sin">sin</button>
+                    <button class="function" data-command="cos">cos</button>
+                    <button class="function" data-command="tan">tan</button>
+                    <button class="operator" data-command="divide">/</button>
+
+                    <button class="function" data-command="asin">sin<sup>-1</sup></button>
+                    <button class="function" data-command="acos">cos<sup>-1</sup></button>
+                    <button class="function" data-command="atan">tan<sup>-1</sup></button>
+                    <button class="operator" data-command="multiply">*</button>
+
+                    <button class="function" data-command="powerOf2">x<sup>2</sup></button>
+                    <button class="function" data-command="powerOf3">x<sup>3</sup></button>
+                    <button class="function" data-command="powerOfY">x<sup>y</sup></button>
+                    <button class="operator" data-command="minus">-</button>
+
+                    <button class="function" data-command="squareRoot">√</button>
+                    <button class="function" data-command="log10">log</button>
+                    <button class="function" data-command="ln">ln</button>
+                    <button class="operator" data-command="add">+</button>
+
+                    <button class="number">7</button>
+                    <button class="number">8</button>
+                    <button class="number">9</button>
+                    <button class="function" data-command="percentage">%</button>
+
+                    <button class="number">4</button>
+                    <button class="number">5</button>
+                    <button class="number">6</button>
+                    <button class="number" data-command="decimal">.</button>
+
+                    <button class="number">1</button>
+                    <button class="number">2</button>
+                    <button class="number">3</button>
+                    <button class="number">0</button>
+
+                    <button class="equals span-2" data-command="equals">=</button>
+                    <button class="function" data-command="toggle-history">History</button>
+                    <button class="function" data-command="Ans">Ans</button>
+                </div>
+            </div>
+        </div>
+        <div class="history-panel">
+            <h2>History</h2>
+            <ul id="history-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
